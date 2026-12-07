@@ -1,0 +1,47 @@
+[
+  {
+    "id": "python-sort-snippet",
+    "system": "Answer concisely with valid Python.",
+    "prompt": "Write a Python function named `dedupe_sorted` that removes duplicates from a sorted list.",
+    "expect": {
+      "contains": [
+        "def dedupe_sorted"
+      ],
+      "not_contains": [
+        "TODO"
+      ]
+    }
+  },
+  {
+    "id": "strict-json-triage",
+    "system": "Return JSON matching the schema.",
+    "prompt": "Classify this bug report: 'App crashes with KeyError when XAI_API_KEY is unset.'",
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string"
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      },
+      "required": [
+        "category",
+        "severity"
+      ],
+      "additionalProperties": false
+    },
+    "expect": {
+      "json_keys": [
+        "category",
+        "severity"
+      ]
+    }
+  }
+]
