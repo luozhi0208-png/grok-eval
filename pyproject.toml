@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-eval"
+version = "0.1.0"
+description = "Lightweight prompt and structured-output regression harness for xAI Grok models"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Tim", email = "2096479125@qq.com" }]
+keywords = ["xai", "grok", "eval", "benchmark", "json-schema"]
+dependencies = ["requests>=2.28"]
+
+[project.scripts]
+grok-eval = "grok_eval.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["grok_eval*"]
